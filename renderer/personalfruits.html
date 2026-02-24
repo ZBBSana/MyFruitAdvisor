@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Advisor - Smart Nutrition</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="fruits.html">Fruit Explorer</a> |
+    <a href="personalfruits.html">My Advisor</a>
+  </nav>
+
+  <h2>My Health Plan</h2>
+  <p style="text-align:center;">Review your selected fruits, update notes, and see your nutritional averages.</p>
+
+  <div id="my-fruits-container">
+     <ul id="my-fruits"></ul>
+  </div>
+
+  <div id="calculations" class="stats-box"></div>
+
+  <div class="stats-buttons">
+    <button onclick="showAverageCalories()">Show Average Calories</button>
+    <button onclick="showHighestSugar()">Show Highest Sugar Fruit</button>
+  </div>
+
+  <script src="fruits.js"></script>
+</body>
+</html>

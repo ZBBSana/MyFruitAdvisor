@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Kiwi",
+    "id": 66,
+    "family": "Actinidiaceae",
+    "order": "Struthioniformes",
+    "genus": "Apteryx",
+    "nutritions": {
+      "calories": 61,
+      "fat": 0.5,
+      "sugar": 9,
+      "carbohydrates": 15,
+      "protein": 1.1
+    },
+    "note": ""
+  },
+  {
+    "name": "Strawberry",
+    "id": 3,
+    "family": "Rosaceae",
+    "order": "Rosales",
+    "genus": "Fragaria",
+    "nutritions": {
+      "calories": 29,
+      "fat": 0.4,
+      "sugar": 5.4,
+      "carbohydrates": 5.5,
+      "protein": 0.8
+    },
+    "note": "Need to eat 5"
+  },
+  {
+    "name": "Blueberry",
+    "id": 33,
+    "family": "Rosaceae",
+    "order": "Rosales",
+    "genus": "Fragaria",
+    "nutritions": {
+      "calories": 29,
+      "fat": 0.4,
+      "sugar": 5.4,
+      "carbohydrates": 5.5,
+      "protein": 0
+    },
+    "note": ""
+  }
+]
